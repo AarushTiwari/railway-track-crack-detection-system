@@ -1,0 +1,9 @@
+image,crack_count,max_crack_area,average_confidence,days_since_maintenance,vibration,temperature,risk_score,risk_level,recommended_action
+Image - 669.jpg,1,50.06377551020408,0.625252902507782,200,6.5,42,93.3,HIGH,Immediate maintenance / speed restriction review
+Image - 672.jpg,2,21.458466198979593,0.6425317227840424,30,2.0,28,52.3,MEDIUM,Schedule inspection within 2 weeks
+Image - 678.jpg,1,11.049107142857142,0.5901886224746704,120,4.0,35,43.9,MEDIUM,Schedule inspection within 2 weeks
+Image - 679.jpg,2,4.870854591836735,0.5960379540920258,90,3.0,30,28.3,LOW,Routine inspection
+Image - 680.jpg,0,0.0,0.0,200,6.5,42,24.9,LOW,Routine inspection
+Image - 681.jpg,1,21.71029855001629,0.42067694664001465,30,2.0,28,50.7,MEDIUM,Schedule inspection within 2 weeks
+Image - 682.jpg,1,4.58569729136164,0.6846892833709717,120,4.0,35,29.0,LOW,Routine inspection
+Image - 683.jpg,1,5.452,0.4480769634246826,200,6.5,42,45.2,MEDIUM,Schedule inspection within 2 weeks

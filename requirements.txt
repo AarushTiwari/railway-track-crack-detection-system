@@ -1,0 +1,6 @@
+inference-sdk
+pillow
+numpy
+pandas
+scikit-learn
+joblib
