@@ -184,4 +184,4 @@ On 8 test images: **1 HIGH (12.5%), 4 MEDIUM (50%), 3 LOW (37.5%)**.
 
 **Aarush Tiwari**
 B.Tech CSE, 6th Semester
-[LinkedIn](https://linkedin.com/in/aarush-tiwari) | aarush30122005@gmail.com
+[LinkedIn](https://linkedin.com/in/aarush-tiwari-54452133b) | aarush30122005@gmail.com
